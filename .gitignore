@@ -1,0 +1,15 @@
+# 本地环境与构建产物
+/local.properties
+/.gradle/
+/build/
+/app/build/
+/.idea/
+*.iml
+*.apk
+*.aab
+
+# 严格禁止提交签名私钥证书
+/keystore/
+*.jks
+*.keystore
+*.p12
